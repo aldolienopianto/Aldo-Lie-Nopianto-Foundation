@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Aldo Lie Nopianto Foundation",
+    "description": "",
+    "home_page_url": "https://aldolienopianto.org",
+    "feed_url": "https://aldolienopianto.org/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Aldo Lie Nopianto"
+    },
+    "items": [
+    ]
+}
